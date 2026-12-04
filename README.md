@@ -1,4 +1,4 @@
-# Program Copernicus - obliczanie NDVI
+# Program Copernicus - obliczanie NDVI (LAB1)
 
 **Autor:** Gracjan Krzympiec / s102376
 
@@ -145,7 +145,7 @@ Poniższy zrzut ekranu przedstawia obliczony wskaźnik `NDVI_HIGH_RES` (w paleci
 
 
 
-# Analiza danych przestrzennych w Pythonie – GeoPandas (Część A)
+# Analiza danych przestrzennych w Pythonie – GeoPandas (Część A)(LAB 2)
 
 Repozytorium zawiera realizację Części A laboratorium z analizy danych przestrzennych dla miasta Opola przy użyciu bibliotek `geopandas`, `shapely`, `pandas`, `pyproj` oraz `matplotlib`.
 
@@ -382,7 +382,7 @@ Poprawność zapisu zweryfikowano za pomocą `gpd.list_layers()` oraz ponownego 
 
 <br><br>
 <p align="center">
-  ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ 
+  ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ 
 </p>
 <br><br>
 
