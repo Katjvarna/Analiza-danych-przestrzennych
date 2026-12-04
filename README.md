@@ -136,7 +136,11 @@ Poniższy zrzut ekranu przedstawia obliczony wskaźnik `NDVI_HIGH_RES` (w paleci
 
 
 
-
+<br><br>
+<p align="center">
+  ✦ ✦ ✦
+</p>
+<br><br>
 
 
 
@@ -376,7 +380,11 @@ Poprawność zapisu zweryfikowano za pomocą `gpd.list_layers()` oraz ponownego 
 
 
 
-
+<br><br>
+<p align="center">
+  ✦ ✦ ✦
+</p>
+<br><br>
 
 
 
