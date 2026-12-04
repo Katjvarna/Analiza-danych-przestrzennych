@@ -501,6 +501,6 @@ Aby uruchomić aplikację lokalnie:
 ```bash
 streamlit run app.py
 ```
-Aplikacja dostępna jest pod adresem `http://localhost:8501`. Po wgraniu pliku `data/centrum_10cm.tif` i kliknięciu **Wykrywaj** (przetworzenie 81 kafelków z paskiem postępu `st.progress`), przy domyślnym progu pewności `0.25` model wykrywa ponad **1400 pojazdów** wraz z ich dokładnymi współrzędnymi na mapie.
+Aplikacja dostępna jest pod adresem `http://localhost:8501`. Po wgraniu pliku `data/centrum_10cm.tif` i kliknięciu **Wykrywaj** (przetworzenie 81 kafelków z paskiem postępu `st.progress`), przy domyślnym progu pewności `0.25` model wykrywa ponad **1422 pojazdów** wraz z ich dokładnymi współrzędnymi na mapie.
 
 ![Podgląd aplikacji Simple Cars Detector](img/cars_detector.png)
