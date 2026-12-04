@@ -134,6 +134,13 @@ Poniższy zrzut ekranu przedstawia obliczony wskaźnik `NDVI_HIGH_RES` (w paleci
 
 ---
 
+
+
+
+
+
+
+
 # Analiza danych przestrzennych w Pythonie – GeoPandas (Część A)
 
 Repozytorium zawiera realizację Części A laboratorium z analizy danych przestrzennych dla miasta Opola przy użyciu bibliotek `geopandas`, `shapely`, `pandas`, `pyproj` oraz `matplotlib`.
@@ -365,6 +372,12 @@ Wyniki zapisano w katalogu `wyniki/` w dwóch standardowych formatach GIS:
 - **`wyniki/pm25_districts.geojson`** (GeoJSON, układ `EPSG:4326`) – format gotowy do wykorzystania w aplikacjach webowych.
 
 Poprawność zapisu zweryfikowano za pomocą `gpd.list_layers()` oraz ponownego wczytania warstwy `districts` (29 wierszy, `EPSG:2180`).
+
+
+
+
+
+
 
 
 # Wykrywanie obiektów na zdjęciach lotniczych – Simple Cars Detector (Lab 3)
